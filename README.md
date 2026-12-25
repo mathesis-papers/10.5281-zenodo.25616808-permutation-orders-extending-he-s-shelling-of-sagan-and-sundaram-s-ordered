@@ -5,13 +5,15 @@
 We extend Zixuan He's affirmative answer (4 December 2026, WRS-P003289-v1, Theorem 5.1, p. 6) to Sagan and Sundaram's Question 6.6 (arXiv:2506.23355v3, §6, p. 40) by characterizing the permutation orders in a shelling that keeps all maximal chains through each permutation consecutive. For ordered partitions of [n] with block sizes 1 mod d, where n,d ≥ 1, the criterion tests rearrangements of at most d+1 consecutive letters within a block. Passing to any proper multiple of d preserves these orders. The inclusion is strict exactly when n ≥ d+2. The largest set of permutations that can start such an order in any sequence has size (min{n,d+1})!.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25616809](https://doi.org/10.5281/zenodo.25616809)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25616808](https://doi.org/10.5281/zenodo.25616808)
 - License: CC-BY-4.0
 - Version: 3
 - Mathesis record: [sagan-sundaram-remainder-one-shellability](https://mathesis-omega-research.apps.chrono-ai.fun/papers/sagan-sundaram-remainder-one-shellability?version=3)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d. Mathesis, version 3. https://mathesis-omega-research.apps.chrono-ai.fun/papers/sagan-sundaram-remainder-one-shellability?version=3
+Haobo Ma, Wenlin Zhang (2026). Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d. Mathesis, version 3. https://doi.org/10.5281/zenodo.25616809
 
 ## Statement progress
 
