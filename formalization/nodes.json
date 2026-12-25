@@ -1,0 +1,160 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:sagan-sundaram-remainder-one-shellability:3:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "d01bb43500297140478493e6b2d09c923a00c388",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/Question66.lean"
+      },
+      "lineage": "collected:sagan-sundaram-remainder-one-shellability:s1",
+      "macros": {
+        "\\Om": "\\breve{\\Omega}^{(d)}_n"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sagan-sundaram-remainder-one-shellability",
+      "scope": "in_scope",
+      "statement": "Let $d,n\\ge1$ be integers. Take the ordered partitions of $[n]$\nwith block sizes $1\\bmod d$ and order them by consecutive coarsening. Adjoin\na minimum. Fix a total order on the permutations of $[n]$.\nThe full order complex has a shelling in which the facets through\neach permutation are consecutive and these groups occur in the\nprescribed order if and only if the following test holds.\n\nFor each such partition, consider the words obtained by listing\nthe elements of each block in any order, keeping the blocks in place.\nAlso test all permutations, treating each word as a single segment.\nIn each test, every word except the first must admit a rearrangement of\nat most $d+1$ consecutive letters within one block (or the single\nsegment) that gives an earlier word.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d",
+      "toolchain": null,
+      "version": 3,
+      "work": "sagan-sundaram-remainder-one-shellability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:sagan-sundaram-remainder-one-shellability:3:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d01bb43500297140478493e6b2d09c923a00c388",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/Question66.lean"
+      },
+      "lineage": "collected:sagan-sundaram-remainder-one-shellability:s2",
+      "macros": {
+        "\\Om": "\\breve{\\Omega}^{(d)}_n"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sagan-sundaram-remainder-one-shellability",
+      "scope": "in_scope",
+      "statement": "Let $d,n\\ge1$ be integers. Take the ordered partitions of $[n]$ with\nblock sizes congruent to $1$ modulo $d$ and order them by consecutive\ncoarsening. Adjoin a minimum. Put $q=\\lfloor(n-1)/d\\rfloor$.\nThe full order complex is pure shellable with $q+2$ vertices per facet.\nDeleting the minimum and any greatest element gives a pure shellable\ncomplex with $q$ vertices per facet if $n\\equiv1\\pmod d$ and $q+1$\notherwise. In both cases maximal chains may be grouped by their\npermutation in any total order that puts a word earlier whenever\nit is obtained by swapping an adjacent descent.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d",
+      "toolchain": null,
+      "version": 3,
+      "work": "sagan-sundaram-remainder-one-shellability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:sagan-sundaram-remainder-one-shellability:3:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d01bb43500297140478493e6b2d09c923a00c388",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/Question66.lean"
+      },
+      "lineage": "collected:sagan-sundaram-remainder-one-shellability:s3",
+      "macros": {
+        "\\Om": "\\breve{\\Omega}^{(d)}_n"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sagan-sundaram-remainder-one-shellability",
+      "scope": "in_scope",
+      "statement": "Fix an integer $n\\ge1$. For each integer $d\\ge1$ let $\\mathcal S_d$ consist of the total\norders on the permutations of $[n]$ for which the full order complex\nof ordered partitions of $[n]$ with block sizes $1\\bmod d$, ordered\nby consecutive coarsening with a minimum adjoined, has a shelling\ngrouped consecutively by permutation in that order.\nIf $e,d$ are positive integers with $e\\mid d$ and $e<d$, then\n$\\mathcal S_e\\subseteq\\mathcal S_d$, strictly if and only if $n\\ge e+2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d",
+      "toolchain": null,
+      "version": 3,
+      "work": "sagan-sundaram-remainder-one-shellability"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:sagan-sundaram-remainder-one-shellability:3:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "d01bb43500297140478493e6b2d09c923a00c388",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/Question66.lean"
+      },
+      "lineage": "collected:sagan-sundaram-remainder-one-shellability:s4",
+      "macros": {
+        "\\Om": "\\breve{\\Omega}^{(d)}_n"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sagan-sundaram-remainder-one-shellability",
+      "scope": "in_scope",
+      "statement": "Let $n,d\\ge1$ be integers and $m=\\min\\{n,d+1\\}$. Take the ordered\npartitions of $[n]$ with block sizes $1\\bmod d$, order them by consecutive\ncoarsening and adjoin a minimum. Consider shellings of the full order complex\nin which the facets through each permutation occur consecutively.\nThe largest set of permutations whose groups can come first in\n\\emph{every} prescribed order has size $m!$. One such set consists\nof all rearrangements of the first $m$ letters of $12\\cdots n$.\nFor any ordering of this set, the remaining groups can follow in\nlexicographic order.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d",
+      "toolchain": null,
+      "version": 3,
+      "work": "sagan-sundaram-remainder-one-shellability"
+    }
+  ]
+}

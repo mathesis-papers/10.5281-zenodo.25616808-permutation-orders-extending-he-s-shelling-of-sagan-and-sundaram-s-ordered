@@ -1,0 +1,373 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Permutation orders extending He's shelling of Sagan and Sundaram's ordered partitions with block sizes one modulo d},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Recursive atom orderings; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Om}{\breve{\Omega}^{(d)}_n}
+\title{Permutation orders extending He's shelling of Sagan and
+Sundaram's ordered partitions with block sizes one modulo $d$}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\setlength{\emergencystretch}{1.5em}
+\maketitle
+
+\begin{abstract}
+\emergencystretch=2em
+We extend Zixuan He's affirmative answer (4 December 2026,
+WRS-P003289-v1, Theorem~5.1, p.~6) to Sagan and Sundaram's Question~6.6
+(arXiv:2506.23355v3, \S6, p.~40) by characterizing the permutation
+orders in a shelling that keeps all maximal chains through each
+permutation consecutive.
+For ordered partitions of $[n]$ with block sizes $1\bmod d$, where
+$n,d\ge1$, the criterion tests rearrangements of at most $d+1$
+consecutive letters within a block. Passing to any proper multiple of
+$d$ preserves these orders. The inclusion is strict exactly when $n\ge d+2$.
+The largest set of permutations that can start such an order in
+any sequence has size $\bigl(\min\{n,d+1\}\bigr)!$.
+\end{abstract}
+
+\section{Which permutation orders work?}
+
+An ordered partition of $[n]=\{1,\ldots,n\}$ is a list of nonempty,
+pairwise disjoint sets with union $[n]$. A coarsening groups consecutive
+blocks and takes the union in each group. For positive integers $d,n$,
+let $\Om$ be the induced order on partitions with every block size
+congruent to $1$ modulo $d$, with a minimum $\hat0$ adjoined
+\cite[\S6, p.~32]{SS}. Sagan and Sundaram pose the following question
+\cite[Question~6.6, p.~40]{SS}.
+\begin{quote}
+Is $\Om$ shellable?
+\end{quote}
+Zixuan He answered yes for all $d,n$ by ordering the permutations
+lexicographically \cite[Theorem~5.1 and \S5.1, pp.~6--7]{He}.
+A later proof appears in \cite[Findings 1--3]{CH}.
+Which orders can replace lexicographic order if all maximal chains
+through each permutation must stay together? Already for $n=3$, we
+can start with the groups for $123$ and $321$ when $d=2$, but not
+when $d=1$. For $d=2$ the six facets differ only in their word. For $d=1$
+these two words share no cover, which precludes this start by Theorem~\ref{orders}.
+
+Each partition can be refined to a permutation, written as a list
+of singletons. These permutations are the atoms, the elements covering
+$\hat0$. In Sagan and Sundaram's example \cite[p.~40]{SS}, take
+$d=2$ and the atom $4123567$. The merge of $412$ also lies above the
+earlier word $1243567$, whereas the merge of $356$ lies above no earlier
+word in lexicographic order. With this order on the words, a recursive
+atom ordering must give the first merge priority. Comparing the two
+partitions lexicographically puts the second merge first. He's construction keeps the lexicographic order of words
+and chooses subsequent orders separately along each chain
+\cite[\S5.1, p.~7]{He}.
+
+The full order complex consists of all chains, including the empty face.
+For the reduced complex we delete the minimum and the greatest element
+if present, as for the proper part in the bounded case \cite[p.~9]{SS}.
+A facet is a maximal face. A complex is pure if all facets have the same
+size. A shelling of a pure complex orders the facets so that for each
+earlier $F$ and later $G$ some $H$ before $G$ satisfies
+$G\setminus H=\{v\}$ with $v\in G\setminus F$.
+Thus every intersection with $G$ from an earlier facet lies in a
+codimension-one face of $G$ already present.
+
+\newpage
+\begin{theorem}\label{orders}
+Let $d,n\ge1$ be integers. Take the ordered partitions of $[n]$
+with block sizes $1\bmod d$ and order them by consecutive coarsening. Adjoin
+a minimum. Fix a total order on the permutations of $[n]$.
+The full order complex has a shelling in which the facets through
+each permutation are consecutive and these groups occur in the
+prescribed order if and only if the following test holds.
+
+For each such partition, consider the words obtained by listing
+the elements of each block in any order, keeping the blocks in place.
+Also test all permutations, treating each word as a single segment.
+In each test, every word except the first must admit a rearrangement of
+at most $d+1$ consecutive letters within one block (or the single
+segment) that gives an earlier word.
+\end{theorem}
+
+\section{Proof of Theorem~\ref{orders}}
+
+\paragraph{Ranks and covers.}
+We recall the count in \cite[\S2 and \S5, pp.~1--2, 6--7]{He}.
+Write $x\lessdot a$ if $a$ covers $x$.
+A union of $t$ blocks has size $t\bmod d$. Hence a group of
+more than one block in an admissible coarsening has at least $d+1$
+blocks, and one may merge its first $d+1$ blocks separately.
+It follows that a cover between partitions merges exactly $d+1$
+consecutive blocks. Each such merge is a cover since any strict
+coarsening removes at least $d$ blocks.
+
+A partition with $s$ blocks therefore has rank $1+(n-s)/d$.
+Put $q=\lfloor(n-1)/d\rfloor$. Maximal partitions have at most $d$
+blocks, hence exactly $n-dq$. This gives the grading of
+\cite[Theorem~6.1(a)--(d), p.~33]{SS} when $n\equiv1\pmod d$
+and also handles every other $n$. If $n-dq=1$, the one-block
+partition is greatest. Otherwise interchanging the first two
+blocks of a maximal partition gives a second maximal partition.
+In this case adjoin an auxiliary greatest element.
+Denote the bounded poset by $P$ and its top by $\hat1$.
+All maximal chains now have the same length, and adding or removing
+a common endpoint leaves facet differences unchanged.
+
+\paragraph{Necessity.}
+The words in a test are exactly the atoms below an element $y$
+of $P$ other than $\hat0$, taking $y=\hat1$ for the unrestricted test.
+Let $b$ be a nonfirst atom below $y$. Take the first maximal chain
+$G$ containing $b,y$ and a chain $F$ through $y$ and an earlier
+atom. By the grouping of facets, $F$ precedes $G$. The shelling
+criterion gives an earlier $H$ retaining every vertex of $F\cap G$,
+in particular $y$. By the choice of $G$, the one vertex lost must be
+$b$. Since there is one vertex at each rank, $H$ uses an earlier atom
+and has the same next vertex $z$ as $G$. If $z$ is a partition, the two words differ only inside its
+merged segment of length $d+1$, contained in one block of $y$ when
+$y$ is a partition. If $z$ is auxiliary, $n\le d$ and the whole word
+is available. This proves the test.
+
+\paragraph{Sufficiency.}
+We construct a recursive atom ordering in the sense of Bj\"orner
+and Wachs \cite[Definition~3.1, pp.~326--327]{BW}. For every saturated
+chain from $\hat0$ to $x$, order the covers of $x$ subject to two rules.
+\begin{enumerate}
+\item After $x\lessdot b$, put first the covers of $b$ that also
+cover some earlier choice at $x$.
+\item If $a$ precedes $b$ among the covers of $x$ and $a,b\le y$,
+there must be a choice $c$ earlier than $b$ at $x$ and some
+$z\le y$ covering both $c$ and $b$.
+\end{enumerate}
+
+At $\hat0$ use the prescribed order. For the second rule apply the
+test below $y$ to $b$, obtaining $c$. If $y$ is a partition, a block containing the changed
+letters has size at least $d+1$, so extend the changed segment to
+$d+1$ letters inside that block and merge them. This gives the same
+cover $z\le y$ of both words. For an auxiliary $y$ use the whole
+word to extend the segment when $n\ge d+1$ and take $z=y$ otherwise.
+
+We use He's common-cover argument \cite[\S2, pp.~1--2]{He}.
+Above a partition $x$, the second rule holds in \emph{every} order,
+with $c=a$. Indeed, two distinct merges of $d+1$ blocks either are
+disjoint or overlap. In the disjoint case perform both merges.
+The result covers both choices and refines any common coarsening.
+
+In the overlapping case their union has between $d+2$ and $2d+1$
+blocks of $x$. If $y$ is a partition, one block of $y$ contains the
+union. The number of blocks of $x$ in it is $1\bmod d$, so it is at
+least $2d+1$. Extend the union inside it to $2d+1$ consecutive blocks.
+Merging this run gives $z\le y$. After either initial merge, the run
+has exactly $d+1$ blocks left, so $z$ covers both choices.
+
+For an auxiliary $y$, extend the union in the whole list if
+$s\ge2d+1$. If $s<2d+1$, each child has $s-d\le d$ blocks and
+is maximal, so $z=y$ works. A partition covered only by the auxiliary
+top presents no pair to check. This proves total semimodularity on
+each interval above a partition \cite[\S5, Theorem~5.1, p.~330]{BW}.
+We can therefore impose the first rule at every step, breaking ties
+arbitrarily.
+
+\paragraph{Facet exchange.}
+By Bj\"orner and Wachs \cite[Theorem~3.2, p.~327]{BW} this gives
+CL-shellability. The implication to shellability is stated in
+\cite[Proposition~2.3, p.~326]{BW} and proved in \cite[Theorem~3.3]{BW82}.
+To track the groups we prove exchange directly. Compare the descent
+argument in \cite[Finding~1]{CH}.
+Order maximal chains of $P$ by their first differing step, using the
+order at their common prefix. The same rule applies above any fixed
+prefix. We show by induction on the remaining length that for chains
+$C$ earlier than $D$ there is an earlier chain than $D$ obtained by
+changing just one vertex of $D$ outside $C$. Length at most one is vacuous.
+If their first steps agree, apply induction after that step.
+
+Otherwise write $a,b$ for the first choices of $C,D$ and $y$ for their
+first common vertex after divergence, possibly $\hat1$. Let $w$ follow
+$b$ on $D$. If $w$ covers an earlier choice than $b$, replace $b$
+by that choice. Otherwise the second rule gives a cover $z$ of
+$b$ below or equal to $y$ which covers an earlier choice. By the first
+rule $z$ precedes $w$. Take a chain through $b,z$, extend it by
+covers to $y$ and follow $D$ from $y$ onwards. This chain precedes $D$
+within the branch through $b$. Induction there changes one vertex of
+$D$ strictly between $b$ and $y$, hence outside $C$.
+
+This is facet exchange, and the first step keeps each group consecutive.
+Removing an auxiliary top preserves the order and proves the theorem.
+
+\section{Consequences}
+
+\begin{corollary}\label{main}
+Let $d,n\ge1$ be integers. Take the ordered partitions of $[n]$ with
+block sizes congruent to $1$ modulo $d$ and order them by consecutive
+coarsening. Adjoin a minimum. Put $q=\lfloor(n-1)/d\rfloor$.
+The full order complex is pure shellable with $q+2$ vertices per facet.
+Deleting the minimum and any greatest element gives a pure shellable
+complex with $q$ vertices per facet if $n\equiv1\pmod d$ and $q+1$
+otherwise. In both cases maximal chains may be grouped by their
+permutation in any total order that puts a word earlier whenever
+it is obtained by swapping an adjacent descent.
+\end{corollary}
+
+\begin{proof}
+Such orders include lexicographic order. In each test, sorting
+the blocks by adjacent descent swaps leads from every word to the
+same word, moving earlier at each swap. Thus every nonfirst word
+has an allowed swap. For lexicographic order this is He's argument
+\cite[\S5.1, p.~7]{He}. The choice of order extends the unrestricted
+argument of
+Sagan and Sundaram \cite[Theorem~2.7, pp.~10--11]{SS} and Rossi's
+weak-order version \cite[Theorem~8.2, p.~20]{R} from $d=1$.
+Theorem~\ref{orders} gives the shelling. Each maximal chain has
+$q+1$ partitions and the minimum. Deleting common endpoints gives
+the stated counts and preserves the shelling as in \cite[final section]{CH}.
+For $n=1$ the sole reduced facet is empty and inherits its group
+from the unique full chain.
+\end{proof}
+
+\newpage
+\begin{corollary}\label{lift}
+Fix an integer $n\ge1$. For each integer $d\ge1$ let $\mathcal S_d$ consist of the total
+orders on the permutations of $[n]$ for which the full order complex
+of ordered partitions of $[n]$ with block sizes $1\bmod d$, ordered
+by consecutive coarsening with a minimum adjoined, has a shelling
+grouped consecutively by permutation in that order.
+If $e,d$ are positive integers with $e\mid d$ and $e<d$, then
+$\mathcal S_e\subseteq\mathcal S_d$, strictly if and only if $n\ge e+2$.
+\end{corollary}
+
+\begin{proof}
+Every test set for $d$ occurs for $e$, and a move of length at most
+$e+1$ has length at most $d+1$. If $n\le e+1$, every order passes
+for both moduli, since each test either has a single word or allows
+the entire word to be rearranged.
+
+Suppose $n\ge e+2$. Put $m=\min\{n,d+1\}$. Interchange positions
+$1$ and $m$ of the identity $12\cdots n$ to form $w$, and move $w$
+to second place in lexicographic order. Every other word already
+nonfirst in a given test retains an earlier witness. In a test
+containing both $w$ and the identity, the exchanged positions
+must belong to one block or segment. Thus $w$ can use the identity.
+
+Consider a test containing $w$ but missing the identity. Now $w$
+comes first. Its first block is a singleton, since a longer block
+would contain positions $1,\ldots,m$ and admit the identity. Let
+$j\ge2$ start the block containing position $m$. To obtain the former
+first word, sort each block of $w$ increasingly. This only moves
+$1$ from position $m$ to $j$, shifting the intervening letters one
+place to the right. If $j=m$ the first word is unchanged. If $j<m$
+the displaced word has $w$ as an earlier witness on $[j,m]$, of
+length $m-j+1\le d$.
+
+Thus the new order passes for $d$. It fails the unrestricted test
+for $e$, since the second word can reach the first only by changing
+a segment of length at least $m>e+1$.
+\end{proof}
+
+\begin{corollary}\label{prefix}
+Let $n,d\ge1$ be integers and $m=\min\{n,d+1\}$. Take the ordered
+partitions of $[n]$ with block sizes $1\bmod d$, order them by consecutive
+coarsening and adjoin a minimum. Consider shellings of the full order complex
+in which the facets through each permutation occur consecutively.
+The largest set of permutations whose groups can come first in
+\emph{every} prescribed order has size $m!$. One such set consists
+of all rearrangements of the first $m$ letters of $12\cdots n$.
+For any ordering of this set, the remaining groups can follow in
+lexicographic order.
+\end{corollary}
+
+\begin{proof}
+Let $A$ be the indicated set of $m!$ words. In any test meeting $A$,
+the lexicographically first word belongs to $A$. Indeed, sorting
+the blocks of a word in $A$ leaves the increasing suffix
+$m+1,\ldots,n$ fixed, since every suffix letter exceeds $m$.
+In a partition test, the first nonsingleton block, if any,
+has length at least $d+1\ge m$, so no later block can meet
+positions $1,\ldots,m$. Hence two words
+of $A$ in the test can differ only within one block on a segment
+of length at most $m$. This also holds in the unrestricted test.
+Thus any nonfirst word of $A$ in the test can use the first one.
+A word outside $A$ that is now nonfirst was already nonfirst
+in its test, since the old minimum lies in $A$ whenever the test
+meets $A$. Its earlier witness remains earlier.
+Theorem~\ref{orders} gives the claimed shelling.
+
+Conversely, suppose every listing of a set can start a group order.
+Any two distinct words in it can come first and second. By the unrestricted test they differ only
+within $m$ consecutive positions. If the set contains at least two
+words, let $p,q$ be the leftmost and rightmost positions that vary.
+Choose two words differing at $p$. If they agree at $q$, a third
+word differing from them at $q$ also differs from at least one of
+them at $p$. Thus some pair differs at both ends, so $q-p+1\le m$.
+All words agree outside $[p,q]$, giving at most $(q-p+1)!\le m!$
+choices. The bound is immediate for smaller sets.
+\end{proof}
+
+For block sizes congruent to $r$ with $1<r<d$, maximal chains can have different lengths, as in the example before Sagan and Sundaram's Question~6.7
+\cite[pp.~40--41]{SS}.
+For that problem see He's M\"obius formula, nonpure shelling and
+homology calculation \cite[Theorems~3.1 and~4.1, pp.~2--6]{He}.
+
+\newpage
+\paragraph{Formal scope.}
+\raggedright
+The Lean declarations
+\texttt{question66\_pure\_shellable} and
+\texttt{question66\_full\_pure\_shellable} in
+\href{https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/Question66.lean}{\texttt{Question66.lean}}
+(namespace \texttt{Rossi.RemainderOne}) prove the pure shellability and facet counts of Corollary~\ref{main}
+for the reduced and full complexes, respectively.
+In \href{https://github.com/the-omega-institute/trureturing/blob/d01bb43500297140478493e6b2d09c923a00c388/D5/S3/Combinatorics/Partitions/SaganSundaramShelling/RemainderOneOrdering.lean}{\texttt{RemainderOneOrdering.lean}},
+\texttt{paper\_lex\_recursive} and \texttt{completed\_lex\_recursive}
+give recursive orders starting with lexicographic order on the original
+poset and on the poset with an extra top, respectively.
+The general criterion for prescribed orders, the descent-swap extension
+and the sharp bounds in Corollaries~\ref{lift} and~\ref{prefix}
+have written proofs above.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{BW82} Anders Bj\"orner and Michelle Wachs,
+\emph{Bruhat order of Coxeter groups and shellability},
+Adv. Math. \textbf{43} (1982), 87--100.
+\href{https://doi.org/10.1016/0001-8708(82)90029-9}{doi:10.1016/0001-8708(82)90029-9}.
+\bibitem{BW} Anders Bj\"orner and Michelle Wachs,
+\emph{On lexicographically shellable posets},
+Trans. Amer. Math. Soc. \textbf{277} (1983), 323--341.
+\href{https://doi.org/10.1090/S0002-9947-1983-0690055-6}{doi:10.1090/S0002-9947-1983-0690055-6}.
+\bibitem{CH} ColdHarvest (hint by coz, solver gpt-6.3-astra),
+\emph{Shellability of ordered partitions with block sizes congruent to one},
+18 December 2026. \href{https://coldharvest.io/run/59}{Run 59, full proof}.
+\bibitem{He} Zixuan He,
+\emph{M\"obius functions and shellings of residue-restricted ordered partitions},
+4 December 2026.
+\href{https://worldresearchstate.com/research/papers/WRS-P003289/v/1/}{WRS-P003289-v1}
+(\href{https://worldresearchstate.com/research/papers/WRS-P003289/v/1/paper.pdf}{PDF}).
+The original \href{https://zenodo.org/records/24807751}{Zenodo record}
+was removed on 18 December 2026.
+\href{https://openalex.org/W7242604763}{OpenAlex W7242604763} records the publication.
+\bibitem{R} Giovanni Rossi,
+\emph{Beyond geometric lattices: pseudo-atoms and redundant join
+representations in the face lattice of the permutohedron} (2026).
+\href{https://arxiv.org/pdf/2611.25741v1}{arXiv:2611.25741v1}.
+\bibitem{SS} Bruce E. Sagan and Sheila Sundaram,
+\emph{Ordered set partition posets} (2026).
+\href{https://arxiv.org/pdf/2506.23355v3}{arXiv:2506.23355v3}.
+Also in \href{https://escholarship.org/uc/item/905878v8}{\emph{Combinatorial Theory} \textbf{6}(4)} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
